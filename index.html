@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marky Faron - CV</title>
+<style>
+  /* Réglages de base */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #baafab;
+    color: #333;
+    line-height: 1.5;
+    padding: 30px 15px;
+  }
+
+  /* Le CV complet (une seule page) */
+  .cv {
+    max-width: 950px;
+    margin: 0px;
+    display: flex;
+    background-color: rgb(236, 239, 245);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Colonne de gauche */
+  .gauche {
+    width: 50%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 30px 22px;
+  }
+
+  .photo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 4px solid white;
+    background-color: #3d566e;
+  }
+
+  .gauche h1 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  .metier {
+    text-align: center;
+    font-size: 14px;
+    color: #0a7b72;
+    margin-bottom: 25px;
+  }
+
+  .gauche h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #5d7389;
+    padding-bottom: 5px;
+    margin: 22px 0 10px 0;
+  }
+
+  .gauche p,
+  .gauche li {
+    font-size: 14px;
+  }
+
+  .gauche ul {
+    list-style: none;
+  }
+
+  .gauche li {
+    margin-bottom: 6px;
+  }
+
+  /* Colonne de droite */
+  .droite {
+    width: 67%;
+    padding: 30px 35px;
+  }
+
+  .droite h2 {
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #2c3e50;
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 4px;
+    margin: 0 0 12px 0;
+  }
+
+  .bloc {
+    margin-bottom: 25px;
+  }
+
+  .droite h3 {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .date {
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+  }
+
+  .element {
+    margin-bottom: 14px;
+  }
+
+  .element p {
+    font-size: 14px;
+  }
+
+  /* Barres des compétences */
+  .competence {
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+
+  .barre {
+    background-color: #dde3ea;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 3px;
+  }
+
+  .niveau {
+    background-color: #2c3e50;
+    height: 8px;
+    border-radius: 4px;
+  }
+
+  /* Affichage sur téléphone : les deux colonnes passent l'une sous l'autre */
+  @media (max-width: 700px) {
+    .cv {
+      flex-direction: column;
+    }
+    .gauche,
+    .droite {
+      width: 100%;
+    }
+  }
+
+  /* Pour l'impression en PDF */
+  @media print {
+    body {
+      background: white;
+      padding: 0;
+    }
+    .cv {
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="cv">
+
+  <!-- ===== COLONNE DE GAUCHE ===== -->
+  <div class="gauche">
+
+    <!-- Mets ta photo dans le même dossier que ce fichier et appelle-la photo.jpg -->
+    <img class="photo" src="WhatsApp Image 2026-11-28 at 19.45.38.jpeg" alt="Photo de Lionel Martin">
+
+    <h1>Marky Faron</h1>
+    <p class="metier">Étudiant en informatique</p>
+
+    <h2>Contact</h2>
+    <ul>
+      <li>20 ans</li>
+      <li>Libreville, Gabon</li>
+      <li>+241 65 83 62 72</li>
+      <li>Markyleondendembombe@exemple.com</li>
+    </ul>
+
+    <h2>Langues</h2>
+    <ul>
+      <li>Français : langue maternelle</li>
+      <li>Anglais : intermédiaire</li>
+    </ul>
+
+    <h2>Centres d'intérêt</h2>
+    <ul>
+      <li>Football</li>
+      <li>Lecture</li>
+    </ul>
+
+  </div>
+
+  <!-- ===== COLONNE DE DROITE ===== -->
+  <div class="droite">
+
+    <div class="bloc">
+      <h2>Profil</h2>
+      <p>Etudiant en informatique de gestion.J'aime la decouverte et experimenté de nouvelles choses</p>
+    </div>
+
+    <div class="bloc">
+      <h2>Formation</h2>
+
+      <div class="element">
+        <h3>Licence en informatique (L3)</h3>
+        <p class="date">2024 - aujourd'hui</p>
+        <p>Institut National de Sciences des Gestions</p>
+      </div>
+
+      <div class="element">
+        <h3>Baccalauréat série scientifique</h3>
+        <p class="date">2024</p>
+        <p> Lycée Jean Hilaire OBAME EYEGHE</p>
+      </div>
+    </div>
+
+    <div class="bloc">
+      <h2>Expérience</h2>
+
+      <div class="element">
+        <h3>Stage d'observation</h3>
+        <p class="date">Été 2025</p>
+        <p>Assistant dans un cyber a LOUIS.</p>
+      </div>
+    </div>
+
+    <div class="bloc">
+      <h2>Compétences</h2>
+
+      <div class="competence">
+        HTML et CSS
+        <div class="barre"><div class="niveau" style="width: 65%;"></div></div>
+      </div>
+
+      <div class="competence">
+        JavaScript
+        <div class="barre"><div class="niveau" style="width: 65%;"></div></div>
+      </div>
+
+      <div class="competence">
+       Joueuer de paris sportif
+        <div class="barre"><div class="niveau" style="width: 100%;"></div></div>
+      </div>
+
+      <div class="competence">
+        Word et Excel
+        <div class="barre"><div class="niveau" style="width: 90%;"></div></div>
+      </div>
+    </div>
+
+    <div class="bloc">
+      <h2>Qualités</h2>
+      <p>Travail en équipe, rigueur, autonomie, curiosité.</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
